@@ -3,9 +3,10 @@ Sports_Allocation = {
     'Ralp Williams' :'Football',
     'Michael Tippett':'Basketball',
     'Edward Elgar':'Baseball',
-    'Rebecca Clarke':'Netabll',
+    'Rebecca Clarke':'Netball',
     'Ethel Smyth':'Badminton',
     'Frank Bridge':'Rugby'
     }
 
-print ('Sports_Allocation')
+for name, sport in Sports_Allocation.items():
+    print(name + ': ' + sport)

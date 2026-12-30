@@ -1,6 +1,6 @@
-#Lists and Tuples
+#Using list indexes and string slices
 # // Indexing
-print('Hello! Could you please provide the year in which you were born?')
+print('Hello'[1])
 
 # Print out a date, given year, month, and day as numbers
 months = [

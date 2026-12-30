@@ -98,7 +98,7 @@ current_users = ['john','andrew', 'peter', 'paul', 'emma']
 new_users = ['john','andrew', 'sam', 'fara', 'kim']
 for new_user in new_users:
     if new_user  in current_users:
-        print("User name is available, provide a new name!")
+        print("Username is taken, provide a new name!")
     else:
         print("Welcome to the page! " + new_user.upper())
 print("\nDo yourself the favor of going through the instructions")
@@ -107,11 +107,11 @@ print("\nDo yourself the favor of going through the instructions")
 ordinal_numbers = list(range(1,10))
 print("\n\nThese are the positions:")
 for value in ordinal_numbers:
-    if value is 1:
+    if value == 1:
         print(str(value) + "st")
-    elif value is 2:
+    elif value == 2:
         print(str(value) + "nd")
-    elif value is 3:
+    elif value == 3:
         print(str(value) + "rd")
     else:
         print(str(value) + "th")

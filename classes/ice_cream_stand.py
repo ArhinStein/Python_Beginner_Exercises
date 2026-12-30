@@ -18,14 +18,16 @@ class IceCreamStand(Restaurant):
     """We add attributes which stores different flavors."""
     def __init__(self,restaurant_name, cuisine_type):
         super().__init__(restaurant_name, cuisine_type)
-        self.flavors = flavors()
-   
-    def displayflavors(self, flavor):
         self.flavors = []
+   
+    def display_flavors(self, *flavors):
+        """Add any new flavors, then show the full list."""
+        for flavor in flavors:
+            self.flavors.append(flavor)
+        print("\nThese are the flavors we have:")
         for flavor in self.flavors:
-            current_flavors = self.flavors.append(flavor)
-        print("\nThese are the flavors we have:\n " + current_flavors)
-    
+            print("- " + flavor.title())
+
 nearest_restaurant = IceCreamStand('protea', 'french')
 nearest_restaurant.describe_restaurant()
 nearest_restaurant.open_restaurant()
@@ -38,5 +40,4 @@ latest_restaurant = IceCreamStand('ahenfie', 'spanish')
 latest_restaurant.describe_restaurant()
 latest_restaurant.open_restaurant()
 
-flavors_available = IceCreamStand()
-flavors_available.displayflavors('choco', 'banana', 'apple')
+latest_restaurant.display_flavors('choco', 'banana', 'apple')
