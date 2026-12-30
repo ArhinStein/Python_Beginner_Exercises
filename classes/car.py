@@ -46,6 +46,9 @@ class Battery():
             range = 240
         elif self.battery_size == 85:
             range = 270
+        else:
+            print("The range for this battery size is unknown.")
+            return
         
         message = "This car can go approximately " + str(range)
         message += " miles on a full charge."

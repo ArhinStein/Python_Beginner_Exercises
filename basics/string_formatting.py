@@ -1,5 +1,5 @@
-fred = '''How do dinosaurs fart
-With their buttocks'''
+fred = '''This is a string
+that covers two lines'''
 print(fred)
 #Embedded Values
 myscore = 1000

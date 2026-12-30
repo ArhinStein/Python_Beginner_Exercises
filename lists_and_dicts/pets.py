@@ -2,9 +2,9 @@
 biggy = {'kinda_animal': 'dog','owner': 'ogracious'}
 climy = {'kinda_animal': 'monkey','owner': 'ewurama'}
 quii = {'kinda_animal': 'pig','owner': 'papa'}
-pussy = {'kinda_animal': 'cat','owner': 'stein'}
+whiskers = {'kinda_animal': 'cat','owner': 'stein'}
 
-pets = [biggy, climy, quii, pussy]
+pets = [biggy, climy, quii, whiskers]
 for pet in pets:
     if pet is biggy:
         print(pet['owner'].title() + " has a " +
@@ -29,9 +29,9 @@ print("   ")
 biggy = {'kinda_animal': 'dog','owner': 'ogracious'}
 climy = {'kinda_animal': 'monkey','owner': 'ewurama'}
 quii = {'kinda_animal': 'pig','owner': 'papa'}
-pussy = {'kinda_animal': 'cat','owner': 'stein'}
+whiskers = {'kinda_animal': 'cat','owner': 'stein'}
 
-pets = [biggy, climy, quii, pussy]
+pets = [biggy, climy, quii, whiskers]
 for pet in pets:
     if pet is biggy:
         'owner' == 'ogracious'

@@ -17,10 +17,10 @@ cities = {
     }
 for city, information in cities.items():
     print("\n\nCountry Name: " + information['country'].title() + "\n")
-    if city is 'accra':
+    if city == 'accra':
         print("\tThey are the most " + information['fact'] + " in Africa.")
 
-    elif city is 'yamousoukro':
+    elif city == 'yamousoukro':
         print("\tThey are the " + information['fact'] + " in Africa.")
 
     else:
