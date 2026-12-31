@@ -1,0 +1,6 @@
+Python is a great platform for doing a lot of things.
+Python has a lot of libraries.
+Python is great for data analysis.
+Python can be used to create games.
+Python can be used to create web applications.
+I love to code in Python.

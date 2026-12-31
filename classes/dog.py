@@ -1,22 +1,30 @@
-# Creating a Dog Class
-#By convention, capitalized names refer to classes in Python
-class Dog():
-    """A simple attempt to model a dog"""
-#A function that is part of a class is a "method"
+"""Practice creating a class and its instances."""
+
+
+class Dog:
+    """A simple model of a dog."""
+
     def __init__(self, name, age):
-        #Initialize name and age attribute.
-        #variables with prefix(self.) can be assessed in any method under a class, they're called "attributes"
-        self.name = name 
+        """Store the dog's name and age."""
+        self.name = name
         self.age = age
 
     def sit(self):
-        #Simulate a dog sitting in response to a command.
-        print(self.name.title() + " is now sitting.")
+        """Return a message showing the dog sitting."""
+        return f"{self.name.title()} is now sitting."
 
     def roll_over(self):
-        #Simulate rolling over in response to a command.
-        print(self.name.title() + " rolled over!")
+        """Return a message showing the dog rolling over."""
+        return f"{self.name.title()} rolled over!"
 
-my_dog = Dog('willie', 4)
-my_dog.sit()
-my_dog.roll_over()
+
+def main():
+    """Create a dog and give it commands."""
+    dog = Dog("willie", 4)
+    print(f"{dog.name.title()} is {dog.age} years old.")
+    print(dog.sit())
+    print(dog.roll_over())
+
+
+if __name__ == "__main__":
+    main()

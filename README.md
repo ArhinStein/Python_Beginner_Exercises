@@ -1,28 +1,40 @@
 # Python Beginner Exercises
 
-Short practice scripts I wrote in 2020 while working through *Python Crash Course* by Eric Matthes. They cover Python syntax and the basics of object-oriented programming. This is a learning archive, not an active project.
+[![Checks](https://github.com/ArhinStein/Python_Beginner_Exercises/actions/workflows/checks.yml/badge.svg)](https://github.com/ArhinStein/Python_Beginner_Exercises/actions/workflows/checks.yml)
 
-## Topics
+Practice scripts covering core Python, from strings and loops to classes, files and error handling. I first wrote them in 2020 while working through *Python Crash Course* by Eric Matthes. In December 2026 they were refactored with AI assistance to follow PEP 8 and to add automated tests.
 
-| Folder | What it covers | Good place to start |
+## What's covered
+
+| Folder | Topics | Start with |
 | --- | --- | --- |
-| [`basics/`](basics) | Variables, strings, maths, user input, `if` statements | [`if_statements.py`](basics/if_statements.py) |
-| [`lists_and_dicts/`](lists_and_dicts) | Lists, slicing, dictionaries, nesting | [`dictionaries.py`](lists_and_dicts/dictionaries.py) |
-| [`loops/`](loops) | `for` and `while` loops, list comprehensions | [`while_loops.py`](loops/while_loops.py) |
-| [`functions/`](functions) | Arguments, default values, return values | [`formatted_name.py`](functions/formatted_name.py) |
-| [`classes/`](classes) | Classes, inheritance, importing from a module | [`my_cars.py`](classes/my_cars.py) |
-| [`files_and_exceptions/`](files_and_exceptions) | Reading and writing files, `try`/`except` | [`division.py`](files_and_exceptions/division.py) |
+| [`basics`](basics) | Strings, arithmetic, user input, conditionals | [`conditionals.py`](basics/conditionals.py) |
+| [`lists_and_dicts`](lists_and_dicts) | Lists, slicing, dictionaries, nested data | [`date_formatter.py`](lists_and_dicts/date_formatter.py) |
+| [`loops`](loops) | `for` and `while` loops, list comprehensions | [`movie_tickets.py`](loops/movie_tickets.py) |
+| [`functions`](functions) | Default, keyword and optional arguments, return values | [`name_formatter.py`](functions/name_formatter.py) |
+| [`classes`](classes) | Classes, inheritance, composition, modules | [`car.py`](classes/car.py) |
+| [`files_and_exceptions`](files_and_exceptions) | Reading and writing files, handling errors | [`division_calculator.py`](files_and_exceptions/division_calculator.py) |
+| [`tests`](tests) | Unit tests with pytest | [`test_classes.py`](tests/test_classes.py) |
 
-## Running a script
+## Run a script
 
-You need Python 3. Run each script from inside its own folder, because some of them open files stored beside them:
+You need Python 3.10 or later. The scripts use only the standard library.
 
+```bash
+git clone https://github.com/ArhinStein/Python_Beginner_Exercises.git
+cd Python_Beginner_Exercises
+python -m classes.car_demo
 ```
-cd classes
-python my_cars.py
+
+Run the other scripts the same way from the main folder: `python -m folder.script_name`, without `.py`. `basics.turtle_drawing` opens a window, so it needs a desktop and Tkinter.
+
+## Run the checks
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+ruff check .
+ruff format --check .
 ```
 
-Many scripts ask you to type something in. Two have extra requirements:
-
-- `loops/for_loops.py` uses NumPy. Install it with `pip install -r requirements.txt`.
-- `basics/turtle_drawing.py` opens a drawing window, so it needs a desktop and Tkinter.
+GitHub Actions runs the same checks on every pull request and every push to `master`.

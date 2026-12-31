@@ -1,9 +1,11 @@
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
 .venv/
 .vscode/
 .idea/
 .DS_Store
 
-# Created by files_and_exceptions/division.py
-programming.txt
+# Created by files_and_exceptions/division_calculator.py
+division_results.txt

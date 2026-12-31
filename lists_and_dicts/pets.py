@@ -1,48 +1,26 @@
-# Code of info about pets and their owners
-biggy = {'kinda_animal': 'dog','owner': 'ogracious'}
-climy = {'kinda_animal': 'monkey','owner': 'ewurama'}
-quii = {'kinda_animal': 'pig','owner': 'papa'}
-whiskers = {'kinda_animal': 'cat','owner': 'stein'}
+"""Loop through a list of dictionaries about pets and their owners."""
 
-pets = [biggy, climy, quii, whiskers]
-for pet in pets:
-    if pet is biggy:
-        print(pet['owner'].title() + " has a " +
-        pet['kinda_animal'].title() + " as a pet.")
+PETS = [
+    {"name": "biggy", "animal": "dog", "owner": "ogracious"},
+    {"name": "climy", "animal": "monkey", "owner": "ewurama"},
+    {"name": "quii", "animal": "pig", "owner": "papa"},
+    {"name": "whiskers", "animal": "cat", "owner": "stein"},
+]
 
-    elif pet is climy:
-        print(pet['owner'].title() + " has a " +
-        pet['kinda_animal'].title() + " as a pet.")
-    
-    elif pet is quii:
-        print(pet['owner'].title() + " has a " +
-        pet['kinda_animal'].title() + " as a pet.")
-    
-    else:
-        print(pet['owner'].title() + " has a " +
-        pet['kinda_animal'].title() + " as a pet.")
-    
-print("   ")
 
-##############################################################
-# Other Approach: Smart Way
-biggy = {'kinda_animal': 'dog','owner': 'ogracious'}
-climy = {'kinda_animal': 'monkey','owner': 'ewurama'}
-quii = {'kinda_animal': 'pig','owner': 'papa'}
-whiskers = {'kinda_animal': 'cat','owner': 'stein'}
+def describe_pet(pet):
+    """Return a sentence about a pet and its owner."""
+    return (
+        f"{pet['owner'].title()} has a {pet['animal']} "
+        f"named {pet['name'].title()}."
+    )
 
-pets = [biggy, climy, quii, whiskers]
-for pet in pets:
-    if pet is biggy:
-        'owner' == 'ogracious'
-    elif pet is climy:
-        'owner' == 'ewurama'
-    elif pet is quii:
-        'owner' == 'papa'
-    else:
-        'owner' == 'ogracious'
 
-    print(pet['owner'].title() + " has a " +
-        (pet['kinda_animal'].title()) + " as a pet.")
+def main():
+    """Print a sentence about each pet."""
+    for pet in PETS:
+        print(describe_pet(pet))
 
-        
+
+if __name__ == "__main__":
+    main()
