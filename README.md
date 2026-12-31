@@ -2,7 +2,7 @@
 
 [![Checks](https://github.com/ArhinStein/Python_Beginner_Exercises/actions/workflows/checks.yml/badge.svg)](https://github.com/ArhinStein/Python_Beginner_Exercises/actions/workflows/checks.yml)
 
-Practice scripts covering core Python, from strings and loops to classes, files and error handling. I first wrote them in 2020 while working through *Python Crash Course* by Eric Matthes. In December 2026 they were refactored with AI assistance to follow PEP 8 and to add automated tests.
+Practice scripts covering core Python, from strings and loops to classes, files and error handling. I first wrote them in 2020 while working through *Python Crash Course* by Eric Matthes. In December 2026 I refactored them, with AI assistance, to follow PEP 8 and added automated tests.
 
 ## What's covered
 
