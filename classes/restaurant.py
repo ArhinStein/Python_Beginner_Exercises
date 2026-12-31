@@ -1,25 +1,48 @@
-#Make a class called Restaurant
-class Restaurant():
+"""Model a restaurant and a more specific kind of restaurant."""
 
-    def __init__(self,restaurant_name, cuisine_type):
-        self.restaurant_name = restaurant_name
+
+class Restaurant:
+    """A simple model of a restaurant."""
+
+    def __init__(self, name, cuisine_type):
+        """Store the restaurant's name and cuisine."""
+        self.name = name
         self.cuisine_type = cuisine_type
 
-    def describe_restaurant(self):
-        print("\nThe " + self.restaurant_name.title() + " restaurant is magnificent.")
-        print(self.restaurant_name.title() + " is centuries old.")
+    def describe(self):
+        """Return a sentence describing the restaurant."""
+        return f"{self.name.title()} serves {self.cuisine_type.title()} food."
 
-    def open_restaurant(self):
-        print(self.restaurant_name.title() + " with its " + self.cuisine_type.title() + " cuisine is opened.")
 
-nearest_restaurant = Restaurant('protea', 'french')
-nearest_restaurant.describe_restaurant()
-nearest_restaurant.open_restaurant()
+class IceCreamStand(Restaurant):
+    """A restaurant that sells ice cream flavors."""
 
-restaurant = Restaurant('star', 'italian')
-restaurant.describe_restaurant()
-restaurant.open_restaurant()
+    def __init__(self, name, flavors=()):
+        """Set up the stand with its starting flavors."""
+        super().__init__(name, cuisine_type="ice cream")
+        self.flavors = list(flavors)
 
-latest_restaurant = Restaurant('ahenfie', 'spanish')
-latest_restaurant.describe_restaurant()
-latest_restaurant.open_restaurant()
+    def add_flavor(self, flavor):
+        """Add a flavor unless the stand already has it."""
+        if flavor not in self.flavors:
+            self.flavors.append(flavor)
+
+    def describe(self):
+        """Return a sentence listing the available flavors."""
+        if not self.flavors:
+            return f"{self.name.title()} has no flavors yet."
+        return f"{self.name.title()} sells {', '.join(self.flavors)}."
+
+
+def main():
+    """Create two restaurants and an ice cream stand."""
+    print(Restaurant("protea", "french").describe())
+    print(Restaurant("star", "italian").describe())
+
+    stand = IceCreamStand("ahenfie", ["chocolate", "banana"])
+    stand.add_flavor("apple")
+    print(stand.describe())
+
+
+if __name__ == "__main__":
+    main()

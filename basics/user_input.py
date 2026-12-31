@@ -1,23 +1,21 @@
-# Example on Parrot
-message = input("Tell me somethng, and I will repeat it back to you: ")
-print(message)
+"""Practice reading and converting user input."""
 
-# Whe your prompt is too long, make a variable and pass that variable to the input
-prompt = "If you tell us who you are, we can personalize the messages you see. "
-prompt += "\nWhat is your first name? "
-name  = input(prompt)
-print("\nHello, " + name + "!" )
 
-# Numeriacal Input
-age = input("How old are you? ")
-age = int(age)
-print(age)
+def main():
+    """Ask the user a few questions and respond to each answer."""
+    message = input("Tell me something, and I will repeat it back to you: ")
+    print(message)
 
-# Modulo Operator
-number = input("Enter a number, and I'll tell you if it's even or odd: ")
-number = int(number)
-if number % 2 == 0:
-    print("\nThe number " + str(number) + " is even. ")
-else: 
-    print("\nThe number " + str(number) + " is odd. ")
+    # Build a long prompt in a variable before passing it to input().
+    prompt = "If you tell us who you are, we can personalize your messages."
+    prompt += "\nWhat is your first name? "
+    name = input(prompt)
+    print(f"\nHello, {name.title()}!")
 
+    # input() returns text, so convert it before doing arithmetic.
+    age = int(input("How old are you? "))
+    print(f"Next year you will be {age + 1}.")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,13 +1,29 @@
-from collections import OrderedDict
+"""Count votes for favorite programming languages."""
 
-favourite_language = OrderedDict()
+from collections import Counter
 
-favorite_languages = {
-    'jen' : 'Python',
-    'sarah' : 'C',
-    'edward' : 'Ruby on Rails',
-    'phil' : 'Python'
-    }
+FAVORITE_LANGUAGES = {
+    "jen": "Python",
+    "sarah": "C",
+    "edward": "Ruby",
+    "phil": "Python",
+}
 
-for name, language in favorite_languages.items():
-    print(name.title() + " 's favourite language is " + language.title() + ".")
+
+def count_votes(favorite_languages):
+    """Return how many people chose each language."""
+    return Counter(favorite_languages.values())
+
+
+def main():
+    """Print each person's choice, then the totals."""
+    for name, language in FAVORITE_LANGUAGES.items():
+        print(f"{name.title()}'s favorite language is {language}.")
+
+    print("\nVotes:")
+    for language, votes in count_votes(FAVORITE_LANGUAGES).most_common():
+        print(f"- {language}: {votes}")
+
+
+if __name__ == "__main__":
+    main()

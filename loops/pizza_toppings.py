@@ -1,38 +1,14 @@
-prompt = "Enter a pizza topping. "
-prompt += "\nEnter 'quit' to stop: "
+"""Collect pizza toppings until the user quits."""
 
-message = ""
-while True:
-    message = input(prompt)
-    if message == 'quit':
-        break
-    else:
-        print("\nI'll add " + message.title() +
-        " topping to your pizza!" + "\n")    
 
-##################################
-'''
-prompt = "Enter a pizza topping. "
-prompt += "\nEnter 'quit' to stop: "
+def main():
+    """Ask for toppings and confirm each one."""
+    while True:
+        topping = input("\nEnter a pizza topping, or 'quit' to stop: ")
+        if topping == "quit":
+            break
+        print(f"I'll add {topping} to your pizza.")
 
-message = ""
-while message != 'quit':
-    message = input(prompt)
-    print("\nI'll add " + message.title() +
-        " topping to your pizza! + "\n"")    
 
-##################################
-
-prompt = "\nEnter a pizza topping. "
-prompt += "\nEnter 'quit' to stop: "
-
-active = True
-while active:
-    message = input(prompt)
-
-    if message == 'quit':
-        active = False
-    else:
-        print("\nI'll add " + message.title() +
-        " topping to your pizza!" + "\n")    
-'''
+if __name__ == "__main__":
+    main()
